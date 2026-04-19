@@ -1,19 +1,70 @@
-const tintColorLight = '#2f95dc';
-const tintColorDark = '#fff';
+const tintColorLight = '#FF8C00';
+const tintColorDark = '#FFD700';
 
-export default {
-  light: {
-    text: '#000',
-    background: '#fff',
-    tint: tintColorLight,
-    tabIconDefault: '#ccc',
-    tabIconSelected: tintColorLight,
-  },
+export const Colors = {
   dark: {
-    text: '#fff',
-    background: '#000',
+    text: '#F5F5F5',
+    textSecondary: '#999999',
+    textMuted: '#666666',
+    background: '#0A0A0A',
+    backgroundElevated: '#111111',
     tint: tintColorDark,
-    tabIconDefault: '#ccc',
+    tabIconDefault: '#555',
     tabIconSelected: tintColorDark,
+    card: '#151515',
+    cardElevated: '#1A1A1A',
+    border: '#222222',
+    borderLight: 'rgba(255,255,255,0.08)',
+    notification: '#FF4500',
+    accent: '#FF8C00',
+    accentLight: '#FFA940',
+    accentGlow: 'rgba(255, 140, 0, 0.15)',
+    success: '#32CD32',
+    successDim: 'rgba(50, 205, 50, 0.15)',
+    error: '#FF4500',
+    errorDim: 'rgba(255, 69, 0, 0.15)',
+    warning: '#FFD700',
+    warningDim: 'rgba(255, 215, 0, 0.15)',
+    glass: 'rgba(255, 255, 255, 0.04)',
+    glassLight: 'rgba(255, 255, 255, 0.08)',
+    glassBorder: 'rgba(255, 255, 255, 0.1)',
+    overlay: 'rgba(0, 0, 0, 0.7)',
+  },
+  light: {
+    text: '#1A0F0E',
+    textSecondary: '#666',
+    textMuted: '#999',
+    background: '#FFF9F5',
+    backgroundElevated: '#FFF',
+    tint: tintColorLight,
+    tabIconDefault: '#CCC',
+    tabIconSelected: tintColorLight,
+    card: '#FFFFFF',
+    cardElevated: '#FFFFFF',
+    border: '#E0E0E0',
+    borderLight: 'rgba(0,0,0,0.05)',
+    notification: '#FF3B30',
+    accent: '#FF8C00',
+    accentLight: '#FFA940',
+    accentGlow: 'rgba(255, 140, 0, 0.1)',
+    success: '#32CD32',
+    successDim: 'rgba(50, 205, 50, 0.1)',
+    error: '#FF4500',
+    errorDim: 'rgba(255, 69, 0, 0.1)',
+    warning: '#FFD700',
+    warningDim: 'rgba(255, 215, 0, 0.1)',
+    glass: 'rgba(0, 0, 0, 0.02)',
+    glassLight: 'rgba(0, 0, 0, 0.04)',
+    glassBorder: 'rgba(0, 0, 0, 0.08)',
+    overlay: 'rgba(0, 0, 0, 0.5)',
   },
 };
+
+export const DrinkColors = {
+  beer: '#FFD700',
+  whiskey: '#CD853F',
+  shot: '#FF6347',
+  custom: '#9370DB',
+};
+
+export default Colors;
